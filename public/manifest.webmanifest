@@ -1,0 +1,28 @@
+{
+  "name": "EJ-KOSEN LMS — Egypt-Japan KOSEN",
+  "short_name": "EJ-KOSEN",
+  "description": "Offline-first Year 1 Materials & Updates Hub for Egypt-Japan KOSEN (10th of Ramadan City).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0D11",
+  "theme_color": "#B50F31",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

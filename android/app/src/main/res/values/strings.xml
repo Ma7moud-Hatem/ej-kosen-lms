@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EJ-KOSEN LMS</string>
+    <string name="title_activity_main">EJ-KOSEN LMS</string>
+    <string name="package_name">edu.ejkosen.lms</string>
+    <string name="custom_url_scheme">edu.ejkosen.lms</string>
+</resources>

@@ -1,0 +1,26 @@
+{
+  "appId": "edu.ejkosen.lms",
+  "appName": "EJ-KOSEN LMS",
+  "webDir": "dist-mobile",
+  "backgroundColor": "#030A1C",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "buildOptions": {
+      "releaseType": "APK"
+    }
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 500,
+      "launchAutoHide": true,
+      "backgroundColor": "#000B21",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#000B21"
+    }
+  }
+}
