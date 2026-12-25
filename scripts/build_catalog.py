@@ -376,7 +376,7 @@ def main():
             "driveVaultUrl": DRIVE_VAULT_URL,
             "apkDownloadUrl": APK_DOWNLOAD_URL,
             "apkVersion": "1.0.0",
-            "apkSizeLabel": "Lightweight APK",
+            "apkSizeLabel": "5.2 MB",
             "totalOriginalBytes": report["totalOriginalBytes"],
             "totalCompressedBytes": report["totalCompressedBytes"],
             "totalSavedPercent": report["totalSavedPercent"],
